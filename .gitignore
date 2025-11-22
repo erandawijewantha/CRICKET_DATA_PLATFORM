@@ -1,0 +1,31 @@
+
+# Data files (too large for git)
+data/raw/*
+data/processed/*
+*.parquet
+*.csv
+*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Keep directory structure
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/metadata/.gitkeep

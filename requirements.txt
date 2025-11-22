@@ -1,0 +1,27 @@
+
+# Data manipulation
+pandas
+numpy
+
+# Data validation
+pydantic
+
+# API/HTTP
+requests
+
+# File handling
+pyyaml
+
+# CLI
+click
+
+# Jupyter for exploration
+jupyter
+ipython
+
+# Utilities
+python-dotenv
+tqdm
+
+# Testing
+pytest
